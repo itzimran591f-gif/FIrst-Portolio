@@ -1,0 +1,804 @@
+a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ul,
+ol,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    list-style: none;
+}
+
+.common-button {
+    color: #FFFFFF;
+    font-weight: 600;
+    font-family: "Nunito", sans-serif;
+    background-color: #8454F5;
+    font-size: 18px;
+    padding: 20px 48px;
+    border-radius: 18px;
+    border: none;
+}
+
+.paragraph {
+    font-size: 18px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 400;
+    color: #29313D;
+    text-transform: capitalize;
+    line-height: 200%;
+}
+
+.heading {
+    color: #29313D;
+    font-size: 56px;
+    font-family: "Open Sans", sans-serif;
+    font-weight: bold;
+    line-height: 140%;
+    text-transform: capitalize;
+}
+
+.main-menu .navbar-brand img {
+    width: 100%;
+}
+
+/*=======================Common_CSS=============================*/
+/*=======================Main-Menu-start=============================*/
+.main-menu {
+    padding-top: 30px;
+
+}
+
+.main-menu ul {
+    gap: 48px;
+}
+
+.main-menu ul li a {
+    color: #29313D;
+    font-weight: 600;
+    font-size: 18px;
+    font-family: "Open Sans", sans-serif;
+
+}
+
+/*===================Main-Menu-End====================*/
+
+
+/*==================Logo-start==================*/
+
+/*===================Logo-End====================*/
+
+/*=====================Banner-start==================*/
+#banner {
+    padding: 130px 0 70px;
+}
+
+.banner-text h1 {
+    font-size: 64px;
+    font-weight: bold;
+    font-family: "Open Sans", sans-serif;
+    color: #29313D;
+    line-height: auto;
+}
+
+.banner-text p {
+    margin: 44px 0 52px;
+    max-width: 516px;
+    border-left: 6px solid #FFC556;
+    padding-left: 20px;
+}
+
+.banner-text .signup-card {
+    background-color: rgba(132, 84, 245, 0.05);
+    padding: 15px 15px 15px 18px;
+    max-width: 630px;
+    border-radius: 24px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.banner-text input {
+    color: #29313D;
+    border: none;
+    text-transform: capitalize;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Nunito", sans-serif;
+    width: 70%;
+    background-color: transparent;
+}
+
+.banner-text .common-button {
+    font-size: 20px;
+}
+
+.banner-img img {
+    width: 100%;
+    height: 100%;
+}
+
+/*=====================Banner-End==================*/
+
+/*=================Sponsor-start================*/
+
+#sponsor {
+    padding: 80px 0;
+}
+
+.companies {
+    width: 100%;
+    height: 100%;
+}
+
+/*=================Sponsor-End================*/
+
+/*=============Solution-start=================*/
+#solution {
+    padding: 120px 0;
+}
+
+.solution-header .paragraph {
+    border-left: 6px solid #FFC556;
+    padding-left: 20px;
+    max-width: 653px;
+}
+
+.solution-content {
+    padding: 80px 0 120px;
+}
+
+.solution-content .solution-box {
+    padding: 24px 24px 48px;
+    border: 1px solid rgba(132, 84, 245, 0.40);
+    border-radius: 30px;
+    transition: all linear 0.3s;
+}
+
+.solution-top .icon-1,
+.solution-top .icon-2,
+.solution-top .icon-3,
+.solution-top .icon-4,
+.solution-top .icon-5,
+.solution-top .icon-6 {
+    height: 70px;
+    width: 70px;
+    font-size: 24px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.solution-top .icon-1 {
+    background-color: rgba(254, 196, 95, 0.15);
+    color: #FEC35F;
+}
+
+.solution-top .icon-2 {
+    background-color: rgba(254, 196, 95, 0.15);
+    color: #FEC35F;
+}
+
+.solution-top .icon-3 {
+    background-color: rgba(117, 186, 82, 0.15);
+    color: #74BA52;
+}
+
+.solution-top .icon-4 {
+    background-color: rgba(96, 120, 255, 0.15);
+    color: #6078FF;
+}
+
+.solution-top .icon-5 {
+    background-color: rgba(242, 120, 96, 0.15);
+    color: #F27860;
+}
+
+.solution-top .icon-6 {
+    background-color: rgba(13, 137, 231, 0.15);
+    color: #0D87E7;
+}
+
+.solution-content {
+    row-gap: 30px;
+}
+
+.solution-content .solution-box .solution-top {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.solution-box h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #29313D;
+    font-family: "Open Sans", sans-serif;
+    transition: all linear 0.3s;
+}
+
+.solution-box .solution-paragraph {
+    color: rgba(41, 49, 61, 0.70);
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Nunito", sans-serif;
+    line-height: 180%;
+    padding-top: 16px;
+    transition: all linear 0.3s;
+}
+
+.solution-box a {
+    margin-top: 24px;
+    color: #29313D;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Nunito", sans-serif;
+    transition: all linear 0.3s;
+}
+
+.solution-box:hover {
+    background-color: #8454F5;
+}
+
+.solution-box:hover h3,
+.solution-box:hover .solution-paragraph,
+.solution-box:hover a,
+.solution-box:hover .solution-top i {
+    color: #FCFCFE;
+}
+
+/*=============Solution-End=============*/
+
+/*=============Join-start=================*/
+#join {
+    padding: 100px 0;
+}
+
+.join-img1 {
+    margin: 83px 0 0px 53px;
+
+}
+
+.join-img {
+    height: 733px;
+    width: 416px;
+    background-color: rgba(99, 62, 185, 0.05);
+    border-radius: 0 150px 150px 0;
+}
+
+.join-heading {
+    margin: 0 0 24px 120px;
+}
+
+.join-heading .common-button {
+    margin: 48px 0 248px 0;
+}
+
+/*=============Join-End=============*/
+
+/*=============Portfolio-start=================*/
+#portfolio {
+    margin: 15px 0;
+}
+
+.nav {
+    padding: 15px;
+    background-color: rgba(219, 204, 252, 0.20);
+    border-radius: 24px;
+    justify-content: space-between;
+}
+
+.service .nav .common-button {
+    padding: 24px 64px;
+}
+
+.service button {
+    background-color: transparent;
+    font-weight: 600;
+    font-family: "Nunito", sans-serif;
+    font-size: 18px;
+    padding: 14px 28px;
+    border-radius: 18px;
+    border: none;
+    color: #8454F5;
+}
+
+.service .nav .active {
+    color: #FFFFFF;
+    background-color: #8454F5;
+}
+
+.portfolio-service {
+    padding-top: 120px;
+}
+
+.portfolio-text .paragraph {
+    padding: 24px 0 48px;
+}
+
+/*=============Portfolio-End=============*/
+
+/*=============Pricing-start=================*/
+#price {
+    padding: 120px 0;
+}
+
+.pricing .price-heading {
+    margin: 0 auto;
+    text-align: center;
+    max-width: 689px;
+}
+
+.toggle-option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+    padding-top: 30px;
+}
+
+
+
+/* From Uiverse.io by gharsh11032000 */
+/* The switch - the box around the slider */
+.switch {
+    position: relative;
+    display: inline-block;
+    height: 40px;
+    width: 70px;
+
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* The slider */
+.slider {
+    padding-left: 7px;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background: #8454F5;
+    border-radius: 50px;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+
+
+.slider:before {
+    content: "";
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 26px;
+    width: 26px;
+    background-color: white;
+    border-radius: 50px;
+    transition: all 0.3s;
+}
+
+.switch input:checked+.slider:before {
+    transform: translateX(32px);
+}
+
+.pricing-content {
+    padding: 80px 0;
+}
+
+.price-box {
+    border: 1px solid #545A64;
+    padding: 48px 0 48px 48px;
+    border-radius: 30px;
+    margin-top: 80px;
+
+}
+
+.price-box.center * {
+    color: white !important;
+}
+
+.price-box.center {
+    margin-top: 0;
+}
+
+.center {
+    background-color: #181059;
+}
+
+.pricing-content h3 {
+    color: #29313D;
+    font-size: 36px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    padding-bottom: 20px;
+}
+
+.price-box ul li .paragraph {
+    color: #8454F5;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Nunito", sans-serif;
+}
+
+.price-box ul li {
+    display: flex;
+    justify-content: space-between;
+    padding-right: 48px;
+}
+
+.price-box {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.price-box i {
+    width: 20px;
+
+}
+
+.price-box .price-icon {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #545A64;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Nunito", sans-serif;
+}
+
+.price-box .common-button {
+    background-color: rgba(132, 84, 245, 0.10);
+    color: #8454F5;
+    padding: 20px 48px;
+}
+
+.price-box .common-button-2 {
+    font-family: "Nunito", sans-serif;
+    background-color: #8454F5;
+    font-size: 18px;
+    padding: 20px 48px;
+    border-radius: 18px;
+    border: none;
+    color: white;
+}
+
+/*=============Pricing-End=============*/
+
+/*=============Fun-fact-start=================*/
+#fun-fact {
+    padding: 70px 0;
+}
+
+.fun-main .watch-demo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background-color: #FEC35F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #F8FAFC;
+    font-size: 45px;
+    position: relative;
+
+}
+
+.fun-main .watch-demo::before {
+    content: "";
+    position: absolute;
+    height: 190px;
+    width: 190px;
+    border-radius: 50%;
+    border: 13px solid transparent;
+
+    border-left-color: #8454F5;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-5deg);
+
+}
+
+.watch-content {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.watch-content p {
+    font-size: 24px;
+    color: #545A64;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+}
+
+.fun-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.fun-main h3 {
+    color: #29313D;
+    font-size: 64px;
+    font-weight: 600;
+    font-family: "Open Sans", sans-serif;
+}
+
+.fun-main p {
+    color: #29313D;
+    font-family: "Nunito", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+
+}
+
+.fun-items {
+    width: 160px;
+}
+
+.fun-items.fun-center {
+    position: relative;
+}
+
+.fun-items.fun-center::before {
+    content: "";
+    width: 2px;
+    height: 100px;
+    background-color: rgba(41, 49, 61, 0.2);
+    position: absolute;
+    left: -68px;
+    top: 50%;
+    transform: translateY(-50%);
+
+}
+
+.fun-items.fun-center::after {
+    content: "";
+    width: 2px;
+    height: 100px;
+    background-color: rgba(41, 49, 61, 0.2);
+    position: absolute;
+    right: -93px;
+    top: 50%;
+    transform: translateY(-50%);
+
+}
+
+/*=============Fun-fact-End=============*/
+
+/*=============Right-Plan-start=================*/
+#choose-plan {
+    padding: 140px 0;
+}
+
+.choose-heading {
+    max-width: 689px;
+}
+
+.choose-content h2 {
+    font-size: 56px;
+    font-weight: 700;
+    color: #29313D;
+    font-family: "Open Sans", sans-serif;
+    line-height: 140%;
+}
+
+.choose-photos {
+    padding-top: 90px;
+    display: flex;
+}
+
+.choose-paragraph {
+    max-width: 446px;
+    margin: 30px 0 20px 60px;
+}
+
+.choose-content .paragraph {
+    font-size: 20px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 400;
+    color: rgba(41, 49, 61, 0.80);
+    text-transform: capitalize;
+    line-height: 180%;
+}
+
+.choose-paragraph .heading {
+    margin: 20px 0 14px;
+    color: #29313D;
+    font-size: 36px;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+    line-height: 180%;
+    text-transform: capitalize;
+}
+
+.icon {
+    display: flex;
+    gap: 24px;
+
+}
+
+.choose-icon i {
+    display: flex;
+    align-items: center;
+    border-radius: 50%;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    text-decoration: none;
+    color: #8454F5;
+    font-size: 15px;
+    border: 1px solid #8454F5;
+    transition: all linear 0.3s;
+}
+
+.choose-icon:hover i {
+    background-color: #8454F5;
+    color: white;
+}
+
+.choose-option {
+    padding-top: 56px;
+    display: flex;
+    gap: 24px;
+}
+
+.angel-left i {
+    width: 64px;
+    height: 64px;
+    background-color: #F3EEFE;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    transition: all linear 0.35s;
+}
+
+.angel-left:hover i {
+    background-color: #8454F5;
+    color: white;
+}
+
+.user {
+    margin-top: 10px;
+}
+
+/*=============Right-Plan-End=============*/
+
+/*=============CTA-start=================*/
+#cta {
+    padding: 140px 0;
+}
+
+.cta-headline {
+    margin: 0 auto;
+    text-align: center;
+    max-width: 820px;
+}
+
+.cta-feature {
+    padding: 28px 0 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+}
+
+.cta-content .signup-form {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.cta-content input {
+    padding: 24px;
+    border-radius: 18px;
+    background-color: #F3EEFE;
+    border-style: none;
+    width: 100%;
+    max-width: 512px;
+}
+
+/*=============CTA-End=============*/
+
+/*=============Footer-start=================*/
+#information {
+    padding: 140px 0 57px;
+}
+
+.image-info .paragraph {
+    max-width: 449px;
+    margin: 44px 0 189px 2px;
+}
+
+.info {
+    display: flex;
+}
+
+.info-feature {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-left: 212px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-heading {
+    color: #29313D;
+    font-size: 24px;
+    font-weight: 600;
+    font-family: "Open Sans", sans-serif;
+    margin-bottom: 48px;
+}
+
+.home-info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.home-info a {
+    text-decoration: none;
+    color: #29313D;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Nunito", sans-serif;
+    line-height: 120%;
+}
+
+.right {
+    display: flex;
+    gap: 660px;
+}
+
+.right .paragraph {
+    font-size: 18px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 400;
+    color: rgba(41, 49, 61, 0.90);
+    text-transform: capitalize;
+    line-height: 180%;
+}
+
+.terms a {
+    margin-right: 50px;
+    text-decoration: none;
+    color: #29313D;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Nunito", sans-serif;
+}
+
+/*=============Footer-End=============*/
+
+/*=============start=================*/
+/*=============End=============*/
+
+/*=============start=================*/
+/*=============End=============*/
+
+/*=============start=================*/
+/*=============End=============*/
